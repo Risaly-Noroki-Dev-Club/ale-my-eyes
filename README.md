@@ -2,7 +2,7 @@
 
 Ale, My Eyes!（AME）是开源的非营利辅助软件，借助无障碍接口和人工智能，帮助视障与肢体障碍的人使用电脑。
 
-本仓库是项目入口。桌面端和移动端源码已于 2026 年 7 月移出本代码树。无头服务位于其独立仓库中。每个组件自行负责其运行时和共享库的副本。Cargo 依赖保留在该仓库内。构建、测试和贡献说明位于你正在更改的仓库中。
+本仓库是项目入口。
 
 ## 组件
 
@@ -48,7 +48,7 @@ MIT。参见 [LICENSE](LICENSE)。
 
 Ale, My Eyes! (AME) is open-source nonprofit assistive software. It uses accessibility APIs and AI to help people with visual or physical disabilities use a computer.
 
-This repository is the project entry point. Desktop and mobile source left this tree in July 2026. The headless service lives in its own repository. Each component owns its runtime and its own copy of the shared library. Cargo dependencies stay inside that repository. Build, test, and contribution instructions are in the repository you are changing.
+This repository is the project entry point.
 
 ## Components
 
